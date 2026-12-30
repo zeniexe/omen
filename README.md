@@ -12,6 +12,8 @@ The system I built to run my PC. I talk to it, it talks back, and I can work wit
 |---|---|
 | [bare-hands](https://github.com/zeniexe/bare-hands) | Hold a 3D model in your hands through a webcam |
 | [hand-mouse](https://github.com/zeniexe/hand-mouse) | Run Windows with your bare hands |
+| [learn-to-kick](https://github.com/zeniexe/learn-to-kick) | A body with real weight teaches itself to kick and backflip |
+| [dress-up](https://github.com/zeniexe/dress-up) | Real clothes on a 3D mannequin, him, her or both |
 | [hopf-knot](https://github.com/zeniexe/hopf-knot) | The home screen: a menu made of rings in four dimensions |
 | [finger-snap](https://github.com/zeniexe/finger-snap) | Hears a finger snap, and nothing else |
 | [page-apart](https://github.com/zeniexe/page-apart) | Any web page, lifted into layers |
